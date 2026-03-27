@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Soumya R. Biswal | Ethical Hacker</title>
+
+<style>
+body {
+    margin: 0;
+    background: #0d1117;
+    color: #00ff9c;
+    font-family: monospace;
+}
+
+.container {
+    padding: 40px;
+}
+
+.terminal {
+    background: #010409;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,255,156,0.2);
+}
+
+.line {
+    margin: 10px 0;
+}
+
+.typing {
+    border-right: 2px solid #00ff9c;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+.nav {
+    margin-top: 30px;
+}
+
+.nav a {
+    display: inline-block;
+    margin-right: 15px;
+    color: #00ff9c;
+    text-decoration: none;
+    border: 1px solid #00ff9c;
+    padding: 8px 15px;
+    border-radius: 5px;
+}
+
+.nav a:hover {
+    background: #00ff9c;
+    color: #000;
+}
+
+.section {
+    margin-top: 60px;
+}
+
+h2 {
+    color: #00ff9c;
+}
+
+.project {
+    border: 1px solid #00ff9c;
+    padding: 15px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.footer {
+    margin-top: 60px;
+    font-size: 14px;
+    opacity: 0.6;
+}
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="terminal">
+    <div class="line">root@som:~$ whoami</div>
+    <div class="line"><span id="typing"></span></div>
+</div>
+
+<div class="nav">
+    <a href="#projects">Projects</a>
+    <a href="#writeups">Writeups</a>
+    <a href="#tools">Tools</a>
+    <a href="#contact">Contact</a>
+</div>
+
+<!-- PROJECTS -->
+<div class="section" id="projects">
+    <h2>Projects</h2>
+
+    <div class="project">
+        <strong>Recon Automation Tool</strong>
+        <p>Automates subdomain enumeration, port scanning, and screenshotting.</p>
+    </div>
+
+    <div class="project">
+        <strong>Vulnerability Research</strong>
+        <p>Discovered and documented web vulnerabilities including XSS and misconfigurations.</p>
+    </div>
+
+</div>
+
+<!-- WRITEUPS -->
+<div class="section" id="writeups">
+    <h2>Writeups</h2>
+    <p>Coming soon: real vulnerability reports and case studies.</p>
+</div>
+
+<!-- TOOLS -->
+<div class="section" id="tools">
+    <h2>Tools</h2>
+    <p>Custom scripts for recon, payload generation, and OSINT tracking.</p>
+</div>
+
+<!-- CONTACT -->
+<div class="section" id="contact">
+    <h2>Contact</h2>
+    <p>Email: som.biswl.404@gmail.com</p>
+    <p>GitHub: github.com/rootsom</p>
+</div>
+
+<div class="footer">
+    root@ganit-sec:~$ echo "Stay Secure"
+</div>
+
+</div>
+
+<script>
+const text = Soumya R. Biswal\nEthical Hacker | Red Team Enthusiast\nSpecializing in Web Exploitation & OSINT";
+let i = 0;
+const speed = 50;
+
+function typeWriter() {
+    if (i < text.length) {
+        document.getElementById("typing").innerHTML += text.charAt(i);
+        i++;
+        setTimeout(typeWriter, speed);
+    }
+}
+
+typeWriter();
+</script>
+
+</body>
+</html>
